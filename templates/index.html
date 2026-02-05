@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intérieur - Interior Design Studio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Intérieur</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/design-quiz">Design Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    Design Your
+                    <strong>Dream Space</strong>
+                </h1>
+                <p>
+                    Transform your living spaces into personalized sanctuaries that reflect your unique style and inspire daily living.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                    <a href="/design-quiz" class="btn btn-secondary">Discover Your Style</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-box"></div>
+                <div class="visual-box"></div>
+                <div class="visual-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="styles-section">
+        <div class="section-header">
+            <h2>Design Styles</h2>
+            <p>Explore our curated collection of interior design aesthetics</p>
+        </div>
+        <div class="styles-grid" id="stylesGrid">
+            <!-- Styles will be loaded dynamically -->
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2>Start Your Project</h2>
+                <p>Let's create something beautiful together</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="style">Preferred Style</label>
+                    <select id="style" name="style" required>
+                        <option value="">Select a style</option>
+                        <option value="modern">Modern Minimalist</option>
+                        <option value="scandinavian">Scandinavian</option>
+                        <option value="industrial">Industrial</option>
+                        <option value="bohemian">Bohemian</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="room">Room Type</label>
+                    <select id="room" name="room" required>
+                        <option value="">Select a room</option>
+                        <option value="living">Living Room</option>
+                        <option value="bedroom">Bedroom</option>
+                        <option value="kitchen">Kitchen</option>
+                        <option value="bathroom">Bathroom</option>
+                        <option value="office">Home Office</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="budget">Budget Range</label>
+                    <select id="budget" name="budget" required>
+                        <option value="">Select budget</option>
+                        <option value="small">$5,000 - $15,000</option>
+                        <option value="medium">$15,000 - $35,000</option>
+                        <option value="large">$35,000+</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Submit Project
+                </button>
+                <div id="successMessage" style="display: none;"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Intérieur Design Studio. Crafting spaces, creating experiences.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Pinterest">Pinterest</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Intérieur</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gallery.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Intérieur</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/design-quiz">Design Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="gallery-hero">
+        <div class="gallery-header">
+            <h1>Design Gallery</h1>
+            <p>A curated collection of our finest interior design projects</p>
+        </div>
+    </section>
+
+    <section class="gallery-filters">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="modern">Modern</button>
+            <button class="filter-btn" data-filter="scandinavian">Scandinavian</button>
+            <button class="filter-btn" data-filter="industrial">Industrial</button>
+            <button class="filter-btn" data-filter="bohemian">Bohemian</button>
+        </div>
+    </section>
+
+    <section class="gallery-grid-section">
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="modern">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2C2C2C 0%, #8B7355 100%);">
+                        <div class="placeholder-text">Modern Living Room</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Modern Minimalist Living</h3>
+                        <p>Clean lines and sophisticated simplicity</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="scandinavian">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #F0EDE5 0%, #8B9F8D 100%);">
+                        <div class="placeholder-text">Scandinavian Bedroom</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Nordic Serenity</h3>
+                        <p>Light, natural, and cozy atmosphere</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="industrial">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3E3E3E 0%, #B87333 100%);">
+                        <div class="placeholder-text">Industrial Loft</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Urban Industrial</h3>
+                        <p>Raw materials and exposed elements</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="bohemian">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #D4A574 0%, #8B6F47 100%);">
+                        <div class="placeholder-text">Bohemian Studio</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Eclectic Bohemian</h3>
+                        <p>Global influences and artistic flair</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="modern">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #F5F5F5 0%, #2C2C2C 100%);">
+                        <div class="placeholder-text">Modern Kitchen</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Contemporary Kitchen</h3>
+                        <p>Sleek design meets functionality</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="scandinavian">
+                <div class="gallery-item-content">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #FFFFFF 0%, #C9A87C 100%);">
+                        <div class="placeholder-text">Scandinavian Office</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Scandinavian Workspace</h3>
+                        <p>Productivity in peaceful surroundings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Intérieur Design Studio. Crafting spaces, creating experiences.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Pinterest">Pinterest</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/gallery.js') }}"></script>
+</body>
+</html>
